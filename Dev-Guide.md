@@ -2,4 +2,4 @@ This is a section of the wiki specifically aimed at helping those who're interes
 
 Please see some related pages below, or reference the sidebar.
 
-TBD
+[Plug-Ins](https://github.com/shawnshyguy/OpenHealthService/wiki/Plug-ins)
